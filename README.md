@@ -25,7 +25,11 @@ npm install
 
 Créer une base `projet_examen` dans MySQL avec une table `tache` (colonnes `id`, `titre`, `description`, `priorite`, `statut`, `date_limite`, `responsable`).
 
-Adapter la connexion dans `config/db.js` (utilisateur et mot de passe MySQL).
+Le mot de passe MySQL est lu dans la variable d'environnement `DB_PASSWORD` (utilisateur `root` par défaut). Sous PowerShell :
+
+```powershell
+$env:DB_PASSWORD = "ton_mot_de_passe"
+```
 
 ## Lancer le projet
 
